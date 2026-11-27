@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conversor de Temperatura y Estado del Agua</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="contenedor">
+        <h1>Conversor de Temperatura del Agua</h1>
+        <p>Ingresa la temperatura en grados Celsius (°C) para convertirla a Fahrenheit (°F) y conocer su estado físico.</p>
+
+        <div class="formulario">
+            <label for="celsius">Temperatura (°C):</label>
+            <input type="number" id="celsius" placeholder="Ej. 25" step="any">
+            <button onclick="calcularTemperatura()">Calcular</button>
+        </div>
+
+        <div id="resultado" class="resultado oculto">
+            <p id="texto-fahrenheit"></p>
+            <p id="texto-estado"></p>
+        </div>
+
+        <div class="referencia">
+            <h3>Gráfica de referencia</h3>
+            <!-- Asegúrate de guardar la imagen del examen como grafica.png en la misma carpeta -->
+            <img src="grafica.png" alt="Gráfica de enfriamiento del agua">
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
